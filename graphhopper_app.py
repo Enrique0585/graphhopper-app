@@ -1,8 +1,19 @@
 import requests
 import urllib.parse
+import os
+from colorama import init, Fore, Style
 
+
+init(autoreset=True)
+
+VERDE = Fore.GREEN
+AMARILLO = Fore.YELLOW
+ROJO = Fore.RED
+RESET = Style.RESET_ALL
+
+# key = ""  # Reemplaza con tu clave de Graphhopper
 route_url = "https://graphhopper.com/api/1/route?"
-key = "0d9dfd9c-db29-483c-9fc6-ed0ab005830d"  # Reemplaza con tu clave de Graphhopper
+key = os.environ.get("GRAPHHOPPER_KEY", "0d9dfd9c-db29-483c-9fc6-ed0ab005830d")
 
 def geocoding(location, key):
     geocode_url = "https://graphhopper.com/api/1/geocode?"
@@ -35,7 +46,7 @@ def geocoding(location, key):
         else:
             new_loc = name
 
-        print("Geocoding API URL for " + new_loc + " (Location Type: " + value + ")\n" + url)
+        print(VERDE + "Geocoding API URL for " + new_loc + " (Location Type: " + value + ")\n" + url + RESET)
     else:
         lat = "null"
         lng = "null"
@@ -57,12 +68,12 @@ def routing(orig, dest, vehicle):
     json_data = replydata.json()
     json_status = replydata.status_code
 
-    print("Routing API Status: " + str(json_status))
+    print(AMARILLO + "Routing API Status: " + str(json_status) + RESET)
     print("Routing API URL:\n" + url)
 
     if json_status == 200:
         print("=================================================")
-        print("Directions from " + orig[3] + " to " + dest[3] + " by " + vehicle)
+        print(ROJO + "Directions from " + orig[3] + " to " + dest[3] + " by " + vehicle)
         print("=================================================")
         print("Distance Traveled: " + str(round(json_data["paths"][0]["distance"] / 1000, 1)) + " km / "
               + str(round(json_data["paths"][0]["distance"] / 1609.34, 1)) + " miles")
@@ -74,8 +85,12 @@ def routing(orig, dest, vehicle):
             print(each["text"] + " ( " + str(round(each["distance"] / 1000, 1)) + " km / "
                   + str(round(each["distance"] / 1609.34, 1)) + " miles )")
         print("=================================================")
+    elif json_status == 400:
+        print(ROJO + "Error 400: " + str(json_data.get("message", "Bad request")) + RESET)
+    elif json_status == 401:
+        print(ROJO + "Error 401: Invalid API key." + RESET)
     else:
-        print("Error: " + str(json_data.get("message", "Unknown error")))
+        print(ROJO + "Error " + str(json_status) + ": " + str(json_data.get("message", "Unknown error")) + RESET)
 
     return json_status
 
