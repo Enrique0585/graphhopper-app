@@ -1,0 +1,60 @@
++++++++++++++++++++++++++++++++++++++++++++++
+Vehicle profiles available on Graphhopper:
++++++++++++++++++++++++++++++++++++++++++++++
+car, bike, foot
++++++++++++++++++++++++++++++++++++++++++++++
+Enter a vehicle profile from the list above: Starting Location: Geocoding API URL for Maturín, Monagas, Venezuela (Location Type: city)
+https://graphhopper.com/api/1/geocode?q=Maturin%2C+Venezuela&limit=1&key=0d9dfd9c-db29-483c-9fc6-ed0ab005830d
+(200, 9.7422774, -63.1888854, 'Maturín, Monagas, Venezuela')
+Destination: Geocoding API URL for Caracas, Distrito Capital, Venezuela (Location Type: city)
+https://graphhopper.com/api/1/geocode?q=Caracas%2C+Venezuela&limit=1&key=0d9dfd9c-db29-483c-9fc6-ed0ab005830d
+(200, 10.5060934, -66.9146008, 'Caracas, Distrito Capital, Venezuela')
+Routing API Status: 200
+Routing API URL:
+https://graphhopper.com/api/1/route?key=0d9dfd9c-db29-483c-9fc6-ed0ab005830d&vehicle=car&point=9.7422774%2C-63.1888854&point=10.5060934%2C-66.9146008
+=================================================
+Directions from Maturín, Monagas, Venezuela to Caracas, Distrito Capital, Venezuela by car
+=================================================
+Distance Traveled: 504.2 km / 313.3 miles
+Trip Duration: 7:45:58
+=================================================
+Continue onto Calle Junín ( 0.1 km / 0.1 miles )
+Turn right onto Avenida Orinoco ( 1.3 km / 0.8 miles )
+Keep right onto Avenida Libertador ( 1.8 km / 1.1 miles )
+Continue onto Avenida Bella Vista ( 27.7 km / 17.2 miles )
+Turn left onto Carretera Nacional Barcelona - Maturín and drive toward Barcelona ( 30.1 km / 18.7 miles )
+At roundabout, take exit 1 onto Carretera Nacional Barcelona - Maturín ( 62.1 km / 38.6 miles )
+Keep left onto Carretera Nacional Barcelona - Maturín ( 41.3 km / 25.7 miles )
+Keep right onto Distribuidor Maturín and take T-16 toward Barcelona ( 22.0 km / 13.7 miles )
+Turn right ( 0.7 km / 0.4 miles )
+Turn right ( 0.1 km / 0.1 miles )
+Turn right ( 0.4 km / 0.2 miles )
+Turn sharp right onto Carretera Potoco - Barbacoas and drive toward Potoco ( 14.4 km / 8.9 miles )
+Continue onto Carretera Potoco - Barbacoas and drive toward Potoco ( 0.0 km / 0.0 miles )
+Turn slight right onto Carretera Caigua - Potoco and drive toward Potoco ( 1.2 km / 0.7 miles )
+Turn left ( 0.0 km / 0.0 miles )
+Turn left onto Autopista Gran Mariscal de Ayacucho and drive toward Píritu ( 37.6 km / 23.4 miles )
+Turn right and take T-9 toward Clarines ( 0.1 km / 0.0 miles )
+Turn slight right onto Carretera de la Costa and drive toward Clarines ( 2.6 km / 1.6 miles )
+Continue onto Carretera de la Costa and drive toward Clarines ( 16.8 km / 10.4 miles )
+Keep right onto Cruce de El Hatillo and drive toward Boca de Uchire ( 0.1 km / 0.0 miles )
+Turn slight right onto Carretera Nacional Vía a Oriente and drive toward Boca de Uchire ( 163.7 km / 101.7 miles )
+Keep left onto Distribuidor Oriente and take T-9, T-12 toward Guatire ( 0.2 km / 0.1 miles )
+Turn left onto Distribuidor Oriente and take T-9, T-12 toward Guatire ( 2.4 km / 1.5 miles )
+Keep left onto Distribuidor Caucagua and drive toward Guatire, Caracas ( 35.2 km / 21.9 miles )
+Keep right onto Distribuidor Casarapa and take T-9 toward Caracas ( 39.5 km / 24.5 miles )
+Keep right onto Distribuidor Bolívar and drive toward Nuevo Circo, El Silencio, Bellas Artes, San Bernardino ( 0.2 km / 0.1 miles )
+Keep left onto Distribuidor Bolívar and drive toward Nuevo Circo, El Silencio ( 1.7 km / 1.1 miles )
+Turn right onto Avenida Sur 5 ( 0.1 km / 0.0 miles )
+Continue onto Avenida Sur 5 ( 0.1 km / 0.1 miles )
+Turn left onto Avenida Universidad ( 0.1 km / 0.1 miles )
+Turn right onto Avenida Sur 3 ( 0.3 km / 0.2 miles )
+Turn left onto Avenida Este 0 ( 0.3 km / 0.2 miles )
+Arrive at destination ( 0.0 km / 0.0 miles )
+=================================================
++++++++++++++++++++++++++++++++++++++++++++++
+Vehicle profiles available on Graphhopper:
++++++++++++++++++++++++++++++++++++++++++++++
+car, bike, foot
++++++++++++++++++++++++++++++++++++++++++++++
+Enter a vehicle profile from the list above: 
