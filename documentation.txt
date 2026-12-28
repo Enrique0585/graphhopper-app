@@ -1,0 +1,1 @@
+"Esto es un documento de prueba para utilizar git desde un modo colaborativo." 
